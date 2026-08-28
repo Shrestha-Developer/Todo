@@ -57,18 +57,20 @@ http://127.0.0.1:8000
 Swagger documentation:
 
 http://127.0.0.1:8000/docs
-📌 API Endpoints
-Method	Endpoint	Description
-POST	/todos/	Create Todo
-GET	/todos/	Get paginated Todos
-GET	/todos/{todo_id}	Get Todo by ID
-GET	/todos/slug/{slug}	Get Todo by slug
-POST	/todos/{todo_id}/complete-today	Complete Todo for today
-POST	/todos/{todo_id}/image	Upload Todo image
+## 📌 API Endpoints
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `POST` | `/todos/` | Create Todo |
+| `GET` | `/todos/` | Get paginated Todos |
+| `GET` | `/todos/{todo_id}` | Get Todo by ID |
+| `GET` | `/todos/slug/{slug}` | Get Todo by slug |
+| `POST` | `/todos/{todo_id}/complete-today` | Complete Todo for today |
+| `POST` | `/todos/{todo_id}/image` | Upload Todo image |
 
 Category filtering is supported through:
+`GET /todos/?category=Learning`
 
-GET /todos/?category=Learning
 ```
 ## 👨‍💻 Author
 
