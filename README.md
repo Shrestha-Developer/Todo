@@ -73,6 +73,6 @@ Category filtering is supported through:
 ```
 ## 👨‍💻 Author
 
-Made with ❤️ by [** Shrestha Mukherjee**](https://github.com/Shrestha-Developer)
+Made with ❤️ by [Shrestha Mukherjee](https://github.com/Shrestha-Developer)
 ```
 This is the version I'd recommend submitting: **professional, short, and enough to show that you understand the project without making the README unnecessarily huge.
